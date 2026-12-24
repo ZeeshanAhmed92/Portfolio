@@ -1,20 +1,38 @@
-import { ArrowRight, ShieldCheck, Radio, Video, Network } from 'lucide-react';
+import { ArrowRight, ShieldCheck, Radio, Video, Network, ClipboardCheck, Users } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const latestProjects = [
   {
     title: 'SalesGuard AI',
-    category: 'Full-Stack AI',
-    description: 'Gemini scores 1M+ Bengali shop-visit recordings a month for Bombay Sweets, with GPS, selfie and silent-recording fraud controls and an offline-first mobile app.',
+    category: 'Sales Intelligence',
+    description: 'Field sales monitoring and fraud prevention for Bombay Sweets: Gemini scores Bengali shop-visit recordings against each rep\'s products, with GPS, selfie and silent-recording fraud controls and an offline-first mobile app.',
     tech: ['Gemini', 'Flask', 'React Native', 'Kotlin'],
     icon: ShieldCheck,
     color: 'from-cyan-500 to-blue-500',
     image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop'
   },
   {
+    title: 'Weekly Sales Meeting Audit',
+    category: 'Sales Intelligence',
+    description: 'Turns one team meeting recording into a performance and commitment report for every sales rep, auto-detects the audit phases covered and scores in-charge training item by item, with the exact quotes behind every finding.',
+    tech: ['Gemini (Vertex AI)', 'Flask', 'pandas', 'Docker'],
+    icon: ClipboardCheck,
+    color: 'from-yellow-500 to-orange-500',
+    image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop'
+  },
+  {
+    title: 'Sales Workforce Assessment',
+    category: 'Sales Intelligence',
+    description: 'AI scoring for hiring, training and field audits: Bengali interviews, sales calls and voice notes are transcribed to English and scored against structured rubrics, every score backed by a quote.',
+    tech: ['Gemini (Vertex AI)', 'GCS', 'Google Drive API', 'Flask'],
+    icon: Users,
+    color: 'from-teal-500 to-cyan-500',
+    image: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&h=400&fit=crop'
+  },
+  {
     title: 'Multilingual TV News Transcription',
     category: 'Speech AI',
-    description: 'On-prem, multi-GPU speech-to-text in English and 22 Indian languages: ~71,000 segments a day, with cross-lingual search and live alerts.',
+    description: 'On-prem, multi-GPU speech-to-text for English and Indian languages, with cross-lingual search, real-time keyword alerts and clip extraction.',
     tech: ['NVIDIA NeMo', 'PyTorch', 'FAISS', 'PostgreSQL'],
     icon: Radio,
     color: 'from-purple-500 to-pink-500',
@@ -23,7 +41,7 @@ const latestProjects = [
   {
     title: '"Shazam for TV Ads"',
     category: 'Audio Fingerprinting',
-    description: 'Finds every airing of a commercial across 200+ recorded channels with sub-second timing; fingerprint lookups 10–20× faster.',
+    description: 'Finds every airing of a commercial across recorded TV channels with sub-second timing, labelling each airing full or partial with a confidence score.',
     tech: ['librosa', 'SciPy', 'FFmpeg', 'React'],
     icon: Video,
     color: 'from-green-500 to-emerald-500',
@@ -62,7 +80,7 @@ const LatestProjectsSection = () => {
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {latestProjects.map((project, index) => (
             <div
               key={index}

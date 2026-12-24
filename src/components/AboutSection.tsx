@@ -68,7 +68,7 @@ const AboutSection = () => {
                   I am an AI Engineer with 6+ years in data analysis, machine learning and production AI across
                   FinTech, EdTech, media, sales intelligence and cloud. I build complete products end to end, from
                   <span className="text-foreground font-semibold"> LLM and audio pipelines</span> to APIs, dashboards and mobile apps.
-                  Today I'm building AI platforms for Bombay Sweets that analyze 1M+ field sales visits a month.
+                  Today I'm building AI sales-intelligence platforms for Bombay Sweets: SalesGuard AI, Weekly Sales Meeting Audit and Sales Workforce Assessment.
                 </p>
                 <p>
                   My philosophy centers on <span className="text-foreground font-semibold">Engineering Excellence</span>: 
