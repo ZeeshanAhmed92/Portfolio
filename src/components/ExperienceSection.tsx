@@ -5,9 +5,9 @@ const experiences = [
     title: 'Senior AI/ML Engineer',
     company: 'Freelance / Contract',
     period: '2022 - Present',
-    description: 'Leading AI development projects for 30+ clients globally. Building GenAI applications, LLM-powered chatbots, voice assistants, and custom ML solutions. Specializing in enterprise-grade AI implementations.',
+    description: 'Leading AI development projects for 10+ clients globally. Building GenAI applications, LLM-powered chatbots, voice assistants, and custom ML solutions. Specializing in enterprise-grade AI implementations.',
     achievements: [
-      'Delivered 50+ successful AI projects',
+      'Delivered 20+ successful AI projects',
       'Built custom LLM training pipelines',
       'Developed voice AI solutions for healthcare',
       'Created AI-powered analytics platforms',

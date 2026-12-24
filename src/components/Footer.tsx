@@ -87,7 +87,7 @@ const Footer = () => {
                 ))}
               </div>
               <span className="text-[10px] font-medium text-muted-foreground uppercase tracking-widest">
-                Trusted by 30+ Global Clients
+                Trusted by 10+ Global Clients
               </span>
             </div>
           </div>
