@@ -1,42 +1,42 @@
-import { ArrowRight, Bot, Brain, FileText, Mic } from 'lucide-react';
+import { ArrowRight, ShieldCheck, Radio, Video, Network } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const latestProjects = [
   {
-    title: 'Enterprise AI Chatbot',
-    category: 'Chatbot',
-    description: 'Multi-lingual customer support chatbot with 95% resolution rate using GPT-4 and RAG architecture.',
-    tech: ['GPT-4', 'LangChain', 'FastAPI', 'PostgreSQL'],
-    icon: Bot,
+    title: 'SalesGuard AI',
+    category: 'Full-Stack AI',
+    description: 'Gemini scores 1M+ Bengali shop-visit recordings a month for Bombay Sweets, with GPS, selfie and silent-recording fraud controls and an offline-first mobile app.',
+    tech: ['Gemini', 'Flask', 'React Native', 'Kotlin'],
+    icon: ShieldCheck,
     color: 'from-cyan-500 to-blue-500',
-    image: 'https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&h=400&fit=crop'
-  },
-  {
-    title: 'Voice Assistant Platform',
-    category: 'Voice AI',
-    description: 'Real-time voice assistant with custom wake word detection and multi-language support.',
-    tech: ['Whisper', 'ElevenLabs', 'WebRTC', 'Python'],
-    icon: Mic,
-    color: 'from-purple-500 to-pink-500',
-    image: 'https://images.unsplash.com/photo-1589254065878-42c9da997008?w=600&h=400&fit=crop'
-  },
-  {
-    title: 'Automated Report Generator',
-    category: 'Automation',
-    description: 'AI-powered system generating custom Excel, CSV, and PDF reports from natural language queries.',
-    tech: ['OpenAI', 'Pandas', 'ReportLab', 'FastAPI'],
-    icon: FileText,
-    color: 'from-green-500 to-emerald-500',
     image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop'
   },
   {
-    title: 'LLM Fine-tuning Pipeline',
-    category: 'ML Training',
-    description: 'Custom fine-tuning pipeline for domain-specific LLMs with automated evaluation and deployment.',
-    tech: ['PyTorch', 'LoRA', 'Weights & Biases', 'Docker'],
-    icon: Brain,
+    title: 'Multilingual TV News Transcription',
+    category: 'Speech AI',
+    description: 'On-prem, multi-GPU speech-to-text in English and 22 Indian languages: ~71,000 segments a day, with cross-lingual search and live alerts.',
+    tech: ['NVIDIA NeMo', 'PyTorch', 'FAISS', 'PostgreSQL'],
+    icon: Radio,
+    color: 'from-purple-500 to-pink-500',
+    image: 'https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=600&h=400&fit=crop'
+  },
+  {
+    title: '"Shazam for TV Ads"',
+    category: 'Audio Fingerprinting',
+    description: 'Finds every airing of a commercial across 200+ recorded channels with sub-second timing; fingerprint lookups 10–20× faster.',
+    tech: ['librosa', 'SciPy', 'FFmpeg', 'React'],
+    icon: Video,
+    color: 'from-green-500 to-emerald-500',
+    image: 'https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=600&h=400&fit=crop'
+  },
+  {
+    title: 'Multi-Agent Department Routing',
+    category: 'Agentic AI',
+    description: 'CrewAI multi-agent system that routes each query to the right department\'s agent, alongside RAG chatbots for enterprise clients.',
+    tech: ['CrewAI', 'GPT-4', 'LangChain', 'RAG'],
+    icon: Network,
     color: 'from-orange-500 to-red-500',
-    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop'
+    image: 'https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&h=400&fit=crop'
   }
 ];
 

@@ -46,9 +46,9 @@ const Footer = () => {
       { name: 'Contact', href: '/contact' },
     ],
     social: [
-      { name: 'GitHub', href: 'https://github.com', icon: Github },
-      { name: 'LinkedIn', href: 'https://linkedin.com', icon: Linkedin },
-      { name: 'Twitter', href: 'https://twitter.com', icon: Twitter },
+      { name: 'GitHub', href: 'https://github.com/ZeeshanAhmed92', icon: Github },
+      { name: 'LinkedIn', href: 'https://www.linkedin.com/in/zeeshanahmed2015/', icon: Linkedin },
+      { name: 'Email', href: 'mailto:zeeshan.ahmed1179@gmail.com', icon: Mail },
     ]
   };
 
@@ -128,7 +128,7 @@ const Footer = () => {
             </div>
             <div className="space-y-2">
               <a 
-                href="mailto:hello@zeeshan.ai" 
+                href="mailto:zeeshan.ahmed1179@gmail.com"
                 className="text-sm font-medium text-foreground hover:text-primary transition-colors flex items-center justify-end gap-2"
               >
                 zeeshan.ahmed1179@gmail.com

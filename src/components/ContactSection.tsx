@@ -6,15 +6,14 @@ import { Mail, MapPin, Phone, Send, Linkedin, Github, Twitter } from 'lucide-rea
 import { useToast } from '@/hooks/use-toast';
 
 const contactInfo = [
-  { icon: Mail, label: 'Email', value: 'hello@aimlexpert.com' },
-  { icon: MapPin, label: 'Location', value: 'Available Worldwide' },
-  { icon: Phone, label: 'Phone', value: '+1 (555) 123-4567' },
+  { icon: Mail, label: 'Email', value: 'zeeshan.ahmed1179@gmail.com' },
+  { icon: MapPin, label: 'Location', value: 'Rawalpindi, Pakistan · Remote worldwide' },
+  { icon: Phone, label: 'Phone', value: '+92 333 8812245' },
 ];
 
 const socialLinks = [
-  { icon: Linkedin, href: '#', label: 'LinkedIn' },
-  { icon: Github, href: '#', label: 'GitHub' },
-  { icon: Twitter, href: '#', label: 'Twitter' },
+  { icon: Linkedin, href: 'https://www.linkedin.com/in/zeeshanahmed2015/', label: 'LinkedIn' },
+  { icon: Github, href: 'https://github.com/ZeeshanAhmed92', label: 'GitHub' },
 ];
 
 const ContactSection = () => {

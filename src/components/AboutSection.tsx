@@ -65,9 +65,10 @@ const AboutSection = () => {
               
               <div className="space-y-6 text-muted-foreground text-lg leading-relaxed">
                 <p>
-                  I am a Senior AI/ML Engineer dedicated to architecting production-ready ecosystems. 
-                  With a deep focus on <span className="text-foreground font-semibold">Generative AI</span>, 
-                  I help businesses transition from simple automation to autonomous, context-aware intelligence.
+                  I am an AI Engineer with 6+ years in data analysis, machine learning and production AI across
+                  FinTech, EdTech, media, sales intelligence and cloud. I build complete products end to end, from
+                  <span className="text-foreground font-semibold"> LLM and audio pipelines</span> to APIs, dashboards and mobile apps.
+                  Today I'm building AI platforms for Bombay Sweets that analyze 1M+ field sales visits a month.
                 </p>
                 <p>
                   My philosophy centers on <span className="text-foreground font-semibold">Engineering Excellence</span>: 

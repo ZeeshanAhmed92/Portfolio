@@ -4,9 +4,9 @@ import { Button } from '@/components/ui/button';
 import { ArrowRight, Terminal } from 'lucide-react';
 
 const stats = [
-  { value: 20, suffix: '+', label: 'Global Clients' },
-  { value: 5, suffix: '+', label: 'Years of Innovation' },
-  { value: 25, suffix: '+', label: 'AI Solutions Built' },
+  { value: '6', suffix: '+', label: 'Years in Data & AI' },
+  { value: '1M', suffix: '+', label: 'Recordings Analyzed / Month' },
+  { value: '200', suffix: '+', label: 'TV Channels Recorded 24/7' },
 ];
 
 const HeroSection = () => {
@@ -27,7 +27,7 @@ const HeroSection = () => {
             </h1>
             
             <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-xl">
-              Specializing in Production-Ready RAG, Voice Assistants, and Autonomous Agents that drive measurable business growth.
+              AI Engineer building production systems end to end: LLM and multi-agent apps, RAG, speech AI in 22+ languages and broadcast video intelligence.
             </p>
 
             <div className="flex flex-wrap gap-4 mb-12">
@@ -61,7 +61,7 @@ const HeroSection = () => {
               <p className="text-gray-500 italic mb-2">// Initializing AI Environment...</p>
               <p><span className="text-primary">import</span> {'{ Agent }'} <span className="text-primary">from</span> 'zeeshan-ai';</p>
               <p className="mt-2"><span className="text-primary">const</span> engineer = <span className="text-yellow-400">new</span> Agent('Zeeshan');</p>
-              <p>engineer.setStack(['RAG', 'LLMs', 'VoiceAI']);</p>
+              <p>engineer.setStack(['LLMs', 'RAG', 'Agents', 'Speech', 'Vision']);</p>
               <p className="mt-4 text-green-400 font-bold">{'>'} Ready to scale your business.</p>
               <p className="animate-pulse text-white mt-1">_</p>
             </div>
