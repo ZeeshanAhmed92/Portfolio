@@ -107,9 +107,9 @@ const About = () => {
                 <div className="grid grid-cols-2 gap-4 pt-4">
                   {[
                     { val: '6+', lab: 'Years Experience' },
-                    { val: '30+', lab: 'Global Clients' },
-                    { val: '50+', lab: 'Projects Delivered' },
-                    { val: '12h', lab: 'Avg. Response Time' }
+                    { val: '10+', lab: 'Global Clients' },
+                    { val: '20+', lab: 'Projects Delivered' },
+                    { val: '0.5h', lab: 'Avg. Response Time' }
                   ].map((stat, i) => (
                     <div key={i} className="glass rounded-2xl p-5 border-glow group hover:border-primary/40 transition-all">
                       <p className="text-3xl font-bold text-gradient">{stat.val}</p>
