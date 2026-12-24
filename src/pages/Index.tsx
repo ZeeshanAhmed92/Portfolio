@@ -6,7 +6,6 @@ import ServicesSection from '@/components/ServicesSection';
 import SkillsSection from '@/components/SkillsSection';
 import LatestProjectsSection from '@/components/LatestProjectsSection';
 import ClientReviewsSection from '@/components/ClientReviewsSection';
-import BlogSection from '@/components/BlogSection';
 import Footer from '@/components/Footer';
 import SocialSidebar from '@/components/SocialSidebar';
 import FloatingContactButton from '@/components/FloatingContactButton';
@@ -45,7 +44,6 @@ const Index = () => {
             <ClientReviewsSection />
           </div>
           
-          <BlogSection />
         </div>
       </main>
       <Footer />

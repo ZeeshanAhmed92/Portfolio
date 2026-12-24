@@ -425,30 +425,6 @@ const projects = [
   },
   // --- MORE PROJECTS ---
   {
-    title: 'Plant Disease Image Classification',
-    category: 'Computer Vision',
-    icon: Sprout,
-    description: 'A deep learning solution for agricultural health monitoring, identifying various plant diseases from leaf images with high precision.',
-    details: [
-      'Built using CNNs and Transfer Learning (ResNet/EfficientNet)',
-      'Pre-processed large-scale datasets with augmentation',
-      'Deployed as a mobile-responsive web app for real-time diagnosis',
-    ],
-    tags: ['TensorFlow', 'CNN', 'Agriculture AI'],
-  },
-  {
-    title: 'Real-time Object Detection (YOLOv8)',
-    category: 'Computer Vision',
-    icon: ScanSearch,
-    description: 'High-speed object detection system utilizing YOLOv8 for security and inventory management.',
-    details: [
-      'Custom trained YOLOv8 models on proprietary datasets',
-      'Implemented real-time video stream processing with tracking',
-      'Optimized with ONNX and TensorRT for low-latency inference',
-    ],
-    tags: ['YOLOv8', 'PyTorch', 'Object Tracking'],
-  },
-  {
     title: 'Structured Multi-Lingual OCR',
     category: 'Computer Vision',
     icon: Layers,
