@@ -42,7 +42,7 @@ const Footer = () => {
       { name: 'About', href: '/about' },
       { name: 'Services', href: '/services' },
       { name: 'Projects', href: '/projects' },
-      { name: 'Articles', href: '/articles' },
+      { name: 'Experience', href: '/experience' },
       { name: 'Contact', href: '/contact' },
     ],
     social: [
