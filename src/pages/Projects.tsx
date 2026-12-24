@@ -258,14 +258,172 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import { 
   ExternalLink, Bot, FileText, Mail, Calculator, MessageSquare, 
-  Brain, BarChart3, BookOpen, Shield, Eye, Video, Mic2, Layers, Languages, Sprout, ScanSearch 
+  Brain, BarChart3, BookOpen, Shield, Eye, Video, Mic2, Layers, Languages, Sprout, ScanSearch,
+  ShieldCheck, Radio, Tv, Tag, Network, Users, ClipboardCheck, NotebookPen, Database, Cloud, GraduationCap
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
-const categories = ['All', 'Agentic AI', 'Chatbots', 'NLP', 'Data Analysis', 'Automation', 'Computer Vision'];
+const categories = ['All', 'Full-Stack AI', 'Speech & Audio', 'Agentic AI', 'Chatbots', 'NLP', 'Data Analysis', 'Automation', 'Computer Vision'];
 
 const projects = [
-  // --- NEW VISION PROJECTS ---
+  // --- FLAGSHIP PRODUCTION PROJECTS ---
+  {
+    title: 'SalesGuard AI',
+    category: 'Full-Stack AI',
+    icon: ShieldCheck,
+    description: 'Field sales monitoring and fraud prevention for Bombay Sweets, a national sales force of ~1,700 routes in Bangladesh.',
+    details: [
+      'Gemini scores 1M+ Bengali shop-visit recordings a month against each rep\'s products',
+      'Fraud controls: shop selfie, GPS at start and end, movement and gap flags, silent-recording detection',
+      'Offline-first React Native app; native Kotlin Bluetooth LE module records joint visits on the manager\'s phone',
+      'Flask/MySQL backend (240+ endpoints) and React + TypeScript portal (15+ dashboards)',
+    ],
+    tags: ['Gemini', 'GCP', 'Flask', 'React Native', 'Kotlin', 'Docker'],
+  },
+  {
+    title: 'Multilingual TV News Transcription & Media Intelligence',
+    category: 'Speech & Audio',
+    icon: Radio,
+    description: 'On-premises media monitoring in English and 22 Indian languages for Media Planet.',
+    details: [
+      'Multi-GPU speech-to-text (NVIDIA NeMo) for dozens of channels: ~71,000 segments a day, peak 200,000',
+      'Cross-lingual search: English queries find mentions across Indian scripts (embeddings, transliteration, FAISS)',
+      'Real-time keyword alerts for brands, people and topics with timestamp-accurate playback and clip extraction',
+      'Open-source models benchmarked across two GPUs: no recurring cloud inference cost',
+    ],
+    tags: ['NVIDIA NeMo', 'PyTorch', 'FAISS', 'Flask', 'PostgreSQL', 'Multi-GPU'],
+  },
+  {
+    title: 'Multi-Channel Live TV Recording & Archive Platform',
+    category: 'Automation',
+    icon: Tv,
+    description: '24/7 broadcast ingestion that feeds AI transcription, built for Media Planet.',
+    details: [
+      '200+ TV channels, 120+ recording at once, on one server with 15 TB of storage',
+      'UDP and YouTube Live sources; self-healing watchdog reconnects streams and resumes recording',
+      'Hourly archives finalized in ~2 s; HLS for smooth in-browser seeking',
+      'Flask dashboard for live viewing, playback, scheduling and clip export',
+    ],
+    tags: ['FFmpeg', 'Flask', 'yt-dlp', 'HLS', 'SQLite', 'Linux'],
+  },
+  {
+    title: 'TV Commercial Detection ("Shazam for TV ads")',
+    category: 'Speech & Audio',
+    icon: Video,
+    description: 'Did my ad air, when, how often and for how long: automated ad monitoring across hours of broadcast.',
+    details: [
+      'Noise- and volume-tolerant audio fingerprints with sub-second start and end times',
+      'Each airing labelled full or partial, with a confidence score',
+      'Parallel multi-channel scanning: detection time cut by 50%, fingerprint lookups 10–20× faster',
+      'Flask job API plus a React dashboard with brand and channel analytics',
+    ],
+    tags: ['Audio Fingerprinting', 'librosa', 'SciPy', 'Flask', 'React'],
+  },
+  {
+    title: 'Broadcast Logo & Ad Detection (CLIP)',
+    category: 'Computer Vision',
+    icon: Tag,
+    description: 'Zero-shot brand exposure measurement: finds any on-screen logo or ad from a single template image.',
+    details: [
+      'CLIP (ViT-B/32) embedding similarity, so new brands need no retraining',
+      'GPU pipeline with fp16 inference, batching and fast PyAV decoding',
+      'Reports brand, channel, start/end timestamps and total on-screen duration',
+    ],
+    tags: ['CLIP', 'PyTorch', 'OpenCV', 'FFmpeg'],
+  },
+  {
+    title: 'Multi-Agent Department Routing',
+    category: 'Agentic AI',
+    icon: Network,
+    description: 'CrewAI multi-agent system that routes each user query to the right department\'s agent.',
+    details: [
+      'GPT-4 intent classification and agent hand-off',
+      'Department-specific knowledge and tools per agent',
+      'Built for enterprise clients at ConsultancyOutfit',
+    ],
+    tags: ['CrewAI', 'GPT-4', 'Multi-Agent'],
+  },
+  {
+    title: 'RAG Agentic Chatbot Suite',
+    category: 'Chatbots',
+    icon: Bot,
+    description: 'Retrieval-augmented chatbots for enterprise clients (Creed, BuzzHR, IG, CS).',
+    details: [
+      'Role-based access to company knowledge',
+      'Agentic tool use on top of RAG retrieval',
+      'Delivered end to end at ConsultancyOutfit',
+    ],
+    tags: ['RAG', 'LangChain', 'GPT-4', 'Vector DB'],
+  },
+  {
+    title: 'Sales Workforce Assessment Platform',
+    category: 'Speech & Audio',
+    icon: Users,
+    description: 'Hiring, training and field-audit scoring for Bombay Sweets.',
+    details: [
+      'Gemini transcribes Bengali interviews, training sessions, sales calls and voice notes into English',
+      'Five rubrics (e.g. a 34-question interview, a 38-point sales-call audit), every score backed by a quote',
+      'Google Drive import, parallel processing and merged Excel and HTML reports',
+    ],
+    tags: ['Gemini (Vertex AI)', 'GCS', 'Google Drive API', 'Flask'],
+  },
+  {
+    title: 'Weekly Sales Meeting Audit',
+    category: 'Speech & Audio',
+    icon: ClipboardCheck,
+    description: 'Turns one team meeting recording into a performance and commitment report for every sales rep.',
+    details: [
+      'Auto-detects which of five audit phases a meeting covers',
+      'Scores in-charge training item by item on 22- and 43-point checklists',
+      'Excel and HTML reports with the exact quotes behind every finding',
+    ],
+    tags: ['Gemini (Vertex AI)', 'pandas', 'Flask', 'Docker'],
+  },
+  {
+    title: 'MS Teams AI Notetaker',
+    category: 'Automation',
+    icon: NotebookPen,
+    description: 'AI meeting assistant for Microsoft Teams that captures and summarizes meetings.',
+    details: [
+      'Built on the MS Teams SDK',
+      'Automatic meeting notes and action items',
+    ],
+    tags: ['MS Teams SDK', 'LLMs', 'Python'],
+  },
+  {
+    title: 'SQL Bot: Natural Language to SQL',
+    category: 'Data Analysis',
+    icon: Database,
+    description: 'Conversational analytics bot that lets non-technical users query databases in plain English.',
+    details: [
+      'GPT-4 generates SQL from natural-language questions',
+      'Built with LangChain',
+    ],
+    tags: ['GPT-4', 'LangChain', 'SQL'],
+  },
+  {
+    title: 'AWS Billing & Services Dashboard',
+    category: 'Data Analysis',
+    icon: Cloud,
+    description: 'Full-stack cloud cost and services dashboard.',
+    details: [
+      'FastAPI backend with a React front end',
+      'Tracks AWS spend and service usage',
+    ],
+    tags: ['AWS', 'FastAPI', 'React'],
+  },
+  {
+    title: 'EdTech Course Content Pipeline',
+    category: 'Automation',
+    icon: GraduationCap,
+    description: 'Turns course PDFs into a complete multimedia learning suite.',
+    details: [
+      'Generates AI course content, mind maps, avatar videos and narration',
+      'End-to-end pipeline from source PDF to learning materials',
+    ],
+    tags: ['Generative AI', 'TTS', 'Python'],
+  },
+  // --- MORE PROJECTS ---
   {
     title: 'Plant Disease Image Classification',
     category: 'Computer Vision',
@@ -289,18 +447,6 @@ const projects = [
       'Optimized with ONNX and TensorRT for low-latency inference',
     ],
     tags: ['YOLOv8', 'PyTorch', 'Object Tracking'],
-  },
-  {
-    title: 'Offline Video Ad Detection',
-    category: 'Computer Vision',
-    icon: Video,
-    description: 'High-performance offline solution for detecting ads within video streams using digital fingerprinting.',
-    details: [
-      'Custom fingerprinting algorithm for identifying ad segments',
-      'Localized database for rapid signature matching',
-      'Optimized for high-speed processing of long-form content',
-    ],
-    tags: ['OpenCV', 'Fingerprinting', 'Offline AI'],
   },
   {
     title: 'Structured Multi-Lingual OCR',

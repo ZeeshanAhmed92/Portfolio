@@ -45,7 +45,7 @@ const About = () => {
                 animate={{ opacity: 1, y: 0 }}
                 className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-[10px] font-bold uppercase tracking-[0.2em] mb-4"
               >
-                <Globe className="w-3 h-3" /> Senior AI Engineer
+                <Globe className="w-3 h-3" /> AI Engineer
               </motion.span>
               <h1 className="text-4xl md:text-6xl font-extrabold mt-2 tracking-tight">
                 About <span className="text-gradient">Zeeshan Ahmed</span>
@@ -96,7 +96,7 @@ const About = () => {
                 </h2>
                 
                 <p className="text-muted-foreground leading-relaxed text-lg">
-                  With over 6 years of experience, I build intelligent systems that can see, hear, and talk. My focus is on creating autonomous agentic workflows that replace manual data entry and decision-making with high-precision AI.
+                  With over 6 years of experience, I build intelligent systems that can see, hear, and talk: speech-to-text in 22+ languages, broadcast video intelligence, RAG and multi-agent LLM apps. I'm currently building AI platforms for Bombay Sweets that analyze 1M+ field sales visits a month.
                 </p>
                 
                 <p className="text-muted-foreground leading-relaxed">

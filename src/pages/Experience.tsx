@@ -148,60 +148,75 @@ import { motion } from 'framer-motion';
 
 const experiences = [
   {
-    title: 'Senior AI Engineer',
-    company: 'Consultancyoutfit',
+    title: 'Freelance AI Engineer',
+    company: 'Bombay Sweets · Bangladesh',
     location: 'Remote',
-    period: '2024 - Present',
-    type: 'Full-time',
-    isPresent: true,
-    description: [
-      'Leading end-to-end AI project lifecycles from architecture to production deployment.',
-      'Developing high-performance GRPO training pipelines for Qwen and DeepSeek models.',
-      'Architecting multi-agentic workflows using LangGraph and CrewAI for enterprise automation.',
-      'Optimizing real-time Computer Vision systems including YOLOv8 and custom OCR pipelines.',
-      'Mentoring specialized engineering teams and establishing MLOps best practices.',
-    ],
-  },
-  {
-    title: 'AI & Data Consultant',
-    company: 'Freelance / Self-Employed',
-    location: 'Global',
-    period: '2023 - Present',
+    period: 'Jul 2025 - Present',
     type: 'Freelance',
     isPresent: true,
     description: [
-      'Designing custom GenAI solutions for international clients, focusing on RAG and LLM fine-tuning.',
-      'Building specialized transcription and translation engines (Hindi, Bengali, Urdu).',
-      'Implementing automated productivity tracking agents integrated with Jira and TimeDoctor.',
-      'Delivering scalable data pipelines and visual intelligence dashboards for diverse industries.',
+      'Built and maintain three production AI platforms for a national sales force of ~1,700 sales routes and 270 zonal in-charges.',
+      'SalesGuard AI: Gemini scores 1M+ Bengali shop-visit recordings a month, with GPS, selfie and silent-recording fraud controls.',
+      'Offline-first React Native app plus a native Kotlin Bluetooth LE module for joint manager visits.',
+      'Flask/MySQL backends with JWT, role-based access, job queues and Alembic migrations; React + TypeScript portal with 15+ dashboards.',
+      'Resilient LLM pipelines with rate limiting, bounded concurrency, retries and restart-safe recovery; deployed with Docker, Nginx and GitHub Actions.',
     ],
   },
   {
     title: 'AI Engineer',
-    company: 'Code Maze',
+    company: 'ConsultancyOutfit',
     location: 'Remote',
-    period: '2020 - 2024',
+    period: 'Oct 2024 - Mar 2026',
     type: 'Full-time',
     isPresent: false,
     description: [
-      'Engineered and fine-tuned domain-specific LLMs using LoRA and QLoRA techniques.',
-      'Built interactive chatbots and voice assistants using GPT-4, LangChain, and Whisper.',
-      'Conducted SOTA research to integrate emerging AI models into production environments.',
-      'Analyzed massive datasets to generate actionable insights and support strategic decisions.',
+      'Delivered 6+ end-to-end AI projects across FinTech, EdTech, media, sales intelligence and cloud.',
+      'Built RAG agentic chatbots for enterprise clients (Creed, BuzzHR, IG, CS) with role-based access.',
+      'Designed a CrewAI multi-agent system that routes each query to the right department\'s agent (GPT-4).',
+      'Built a Teams AI notetaker, a GPT-4 text-to-SQL bot and an AWS billing dashboard (FastAPI, React).',
+      'Built an EdTech pipeline turning course PDFs into AI content, mind maps, avatar videos and narration.',
+      'Automated Time Doctor, Jira, GitHub, Azure and AWS data into Power BI dashboards with n8n.',
     ],
   },
   {
-    title: 'Data Analyst',
-    company: 'Freelance / Contract',
-    location: 'Pakistan',
-    period: '2018 - 2020',
+    title: 'Freelance AI Engineer',
+    company: 'Media Planet',
+    location: 'Remote',
+    period: 'Oct 2022 - Sep 2024',
+    type: 'Freelance',
+    isPresent: false,
+    description: [
+      'Designed a live news monitoring platform covering transcription, logo detection and ad detection.',
+      'Built on-prem, multi-GPU speech-to-text (NVIDIA NeMo) for English and 22 Indian languages, ~71,000 segments a day.',
+      'Built a 24/7 FFmpeg platform recording 200+ TV channels, 120+ at once, with self-healing streams.',
+      '"Shazam for TV ads": audio fingerprinting that finds every airing with sub-second timing; lookups 10–20× faster.',
+      'Developed CLIP-based logo detection reporting brand, channel, timestamps and on-screen duration.',
+    ],
+  },
+  {
+    title: 'Junior AI Developer',
+    company: 'CodeMaze',
+    location: 'Remote',
+    period: 'Mar 2021 - Aug 2022',
     type: 'Full-time',
     isPresent: false,
     description: [
-      'Developed end-to-end ETL pipelines for automated data extraction and transformation.',
-      'Built interactive executive dashboards using Power BI and SQL for real-time monitoring.',
-      'Optimized operational efficiency through Python-based predictive data modeling.',
-      'Collaborated across departments to enhance data quality and reporting accuracy.',
+      'Developed, tested and optimized NLP and classification models, from preprocessing to deployment.',
+      'Built LSTM sentiment analysis, BERTopic topic modelling and text classification pipelines for clients.',
+      'Analyzed large structured and unstructured datasets, improving data quality and reporting.',
+      'Built automated reporting dashboards with data-driven recommendations.',
+    ],
+  },
+  {
+    title: 'Data Analyst | Python & Power BI Developer',
+    company: 'Kaggle & Freelance',
+    location: 'Pakistan',
+    period: 'Jan 2020 - Feb 2021',
+    type: 'Freelance',
+    isPresent: false,
+    description: [
+      'Python modelling (Pandas, NumPy, Scikit-Learn) and Power BI dashboards for retail and finance clients.',
+      'Competed in Kaggle competitions with XGBoost, LightGBM and Random Forest ensembles.',
     ],
   },
 ];
@@ -235,7 +250,7 @@ const Experience = () => {
                   Experience <span className="text-gradient">& Growth</span>
                 </h1>
                 <p className="text-muted-foreground mt-6 max-w-2xl mx-auto text-lg font-light">
-                  Currently scaling <span className="text-yellow-500 font-medium italic">Active Projects</span> while building on 6+ years of data and AI foundations.
+                  Currently building <span className="text-yellow-500 font-medium italic">production AI platforms</span> on 6+ years of data and AI experience.
                 </p>
               </motion.div>
             </header>
