@@ -259,16 +259,28 @@ import Footer from '@/components/Footer';
 import { 
   ExternalLink, Bot, FileText, Mail, Calculator, MessageSquare, 
   Brain, BarChart3, BookOpen, Shield, Eye, Video, Mic2, Layers, Languages, Sprout, ScanSearch,
-  ShieldCheck, Radio, Tv, Tag, Network, Users, ClipboardCheck, NotebookPen, Database, Cloud, GraduationCap
+  ShieldCheck, Radio, Tv, Tag, Network, Users, ClipboardCheck, NotebookPen, Database, Cloud, GraduationCap,
+  type LucideIcon
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 const categories = ['All', 'Full-Stack AI', 'Speech & Audio', 'Agentic AI', 'Chatbots', 'NLP', 'Data Analysis', 'Automation', 'Computer Vision'];
 
-const projects = [
+type Project = {
+  title: string;
+  image?: string;
+  category: string;
+  icon: LucideIcon;
+  description: string;
+  details: string[];
+  tags: string[];
+};
+
+const projects: Project[] = [
   // --- FLAGSHIP PRODUCTION PROJECTS ---
   {
     title: 'SalesGuard AI',
+    image: 'salesguard-ai',
     category: 'Full-Stack AI',
     icon: ShieldCheck,
     description: 'Field sales monitoring and fraud prevention for Bombay Sweets, a national sales force of ~1,700 routes in Bangladesh.',
@@ -282,6 +294,7 @@ const projects = [
   },
   {
     title: 'Multilingual TV News Transcription & Media Intelligence',
+    image: 'multilingual-tv-news',
     category: 'Speech & Audio',
     icon: Radio,
     description: 'On-premises media monitoring in English and 22 Indian languages for Media Planet.',
@@ -295,6 +308,7 @@ const projects = [
   },
   {
     title: 'Multi-Channel Live TV Recording & Archive Platform',
+    image: 'live-tv-recording',
     category: 'Automation',
     icon: Tv,
     description: '24/7 broadcast ingestion that feeds AI transcription, built for Media Planet.',
@@ -308,11 +322,12 @@ const projects = [
   },
   {
     title: 'TV Commercial Detection ("Shazam for TV ads")',
+    image: 'tv-commercial-detection',
     category: 'Speech & Audio',
     icon: Video,
     description: 'Did my ad air, when, how often and for how long: automated ad monitoring across hours of broadcast.',
     details: [
-      'Noise- and volume-tolerant audio fingerprints with sub-second start and end times',
+      'Noise- and volume-tolerant audio fingerprints with start and end times for every airing',
       'Each airing labelled full or partial, with a confidence score',
       'Parallel multi-channel scanning: detection time cut by 50%, fingerprint lookups 10–20× faster',
       'Flask job API plus a React dashboard with brand and channel analytics',
@@ -357,6 +372,7 @@ const projects = [
   },
   {
     title: 'Sales Workforce Assessment Platform',
+    image: 'sales-workforce-assessment',
     category: 'Speech & Audio',
     icon: Users,
     description: 'Hiring, training and field-audit scoring for Bombay Sweets.',
@@ -369,6 +385,7 @@ const projects = [
   },
   {
     title: 'Weekly Sales Meeting Audit',
+    image: 'weekly-sales-meeting-audit',
     category: 'Speech & Audio',
     icon: ClipboardCheck,
     description: 'Turns one team meeting recording into a performance and commitment report for every sales rep.',
@@ -414,6 +431,7 @@ const projects = [
   },
   {
     title: 'EdTech Course Content Pipeline',
+    image: 'course-content-platform',
     category: 'Automation',
     icon: GraduationCap,
     description: 'Turns course PDFs into a complete multimedia learning suite.',
@@ -422,6 +440,58 @@ const projects = [
       'End-to-end pipeline from source PDF to learning materials',
     ],
     tags: ['Generative AI', 'TTS', 'Python'],
+  },
+  {
+    title: 'Multi-Agent AI Assistant for HR Platform',
+    image: 'hr-assistant',
+    category: 'Agentic AI',
+    icon: Network,
+    description: 'Gives 80+ employees instant, context-aware answers on work, leave and onboarding.',
+    details: [
+      'CrewAI orchestrator routes each query to a search, RAG, OCR or HR agent',
+      'In-browser copilot with suggestions based on the open tab and Jira and Confluence data',
+      'Role-based permissions limit each user to the data their role allows',
+    ],
+    tags: ['CrewAI', 'LangChain', 'GPT-5', 'FAISS', 'Azure'],
+  },
+  {
+    title: 'Agentic Multimodal RAG System',
+    image: 'multimodal-rag',
+    category: 'Agentic AI',
+    icon: Layers,
+    description: 'One assistant for documents, spreadsheets, images, audio, databases and the web, with sources cited. A personal project.',
+    details: [
+      'LangGraph orchestrator plans each question and runs specialist agents in parallel',
+      'Verifier agent checks every sentence against its source and removes claims it cannot confirm',
+      'Semantic cache answers similar questions without calling the LLM again',
+    ],
+    tags: ['LangGraph', 'LlamaIndex', 'Cohere Embed 4', 'FAISS', 'DuckDB'],
+  },
+  {
+    title: 'Company Data Automation & Reporting Platform',
+    image: 'data-automation',
+    category: 'Data Analysis',
+    icon: BarChart3,
+    description: 'Consolidates productivity, engineering and cloud data into executive-level reporting.',
+    details: [
+      'Automated extraction from Time Doctor, Jira, GitHub, Azure and AWS through their REST APIs',
+      'Scheduled Python scripts and n8n workflows keep data current without manual exports',
+      'Power BI dashboards give leadership a single view across teams and projects',
+    ],
+    tags: ['Python', 'n8n', 'Power BI', 'REST APIs'],
+  },
+  {
+    title: 'AI Topic Discovery & Text Analytics',
+    image: 'topic-discovery',
+    category: 'NLP',
+    icon: Brain,
+    description: 'Condensed 650+ long interview transcripts (5M+ words) into 220 readable, named topics.',
+    details: [
+      'Full BERTopic workflow: embeddings, UMAP and HDBSCAN clustering',
+      'GPT-4o mini names every topic in plain language',
+      'Interactive Plotly charts of topic frequency and sentiment',
+    ],
+    tags: ['BERTopic', 'UMAP', 'HDBSCAN', 'GPT-4o mini', 'Plotly'],
   },
   // --- MORE PROJECTS ---
   {
@@ -502,6 +572,7 @@ const projects = [
   },
   {
     title: 'Excel Formula Automation App',
+    image: 'excel-assistant',
     category: 'Automation',
     icon: Calculator,
     description: 'Intelligent automation agent using Llama 3.2 for generating Excel formulas from natural language.',
@@ -569,6 +640,9 @@ const Projects = () => {
     (project) => activeCategory === 'All' || project.category === activeCategory
   );
 
+  // Projects with an image go first so every row of cards lines up
+  const orderedProjects = [...filteredProjects].sort((a, b) => Number(!!b.image) - Number(!!a.image));
+
   return (
     <div className="min-h-screen bg-background">
       <Navbar />
@@ -604,11 +678,29 @@ const Projects = () => {
 
             {/* Projects Grid */}
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {filteredProjects.map((project, index) => (
+              {orderedProjects.map((project, index) => (
                 <div
                   key={index}
                   className="glass rounded-2xl p-6 border-glow card-glow hover:border-primary/40 transition-all duration-300 group flex flex-col"
                 >
+                  {project.image && (
+                    <a
+                      href={`${import.meta.env.BASE_URL}projects/${project.image}.jpg`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Open the ${project.title} image`}
+                      className="block -mx-6 -mt-6 mb-5 overflow-hidden rounded-t-2xl border-b border-border/50"
+                    >
+                      <img
+                        src={`${import.meta.env.BASE_URL}projects/${project.image}.jpg`}
+                        alt={`${project.title} screen`}
+                        loading="lazy"
+                        width={1200}
+                        height={900}
+                        className="w-full h-auto group-hover:scale-105 transition-transform duration-500"
+                      />
+                    </a>
+                  )}
                   <div className="flex justify-between items-start mb-4">
                     <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
                       <project.icon className="w-6 h-6 text-primary" />
@@ -647,6 +739,12 @@ const Projects = () => {
                 </div>
               ))}
             </div>
+
+            <p className="text-muted-foreground text-xs text-center mt-10 max-w-3xl mx-auto">
+              Screens use demo data to protect client confidentiality. Visuals are design previews and may differ from
+              the live product. The TV Commercial Detection, RAG and Topic Discovery images show real results, with
+              client names removed.
+            </p>
           </div>
         </div>
       </section>

@@ -9,7 +9,7 @@ const latestProjects = [
     tech: ['Gemini', 'Flask', 'React Native', 'Kotlin'],
     icon: ShieldCheck,
     color: 'from-cyan-500 to-blue-500',
-    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop'
+    image: `${import.meta.env.BASE_URL}projects/salesguard-ai.jpg`
   },
   {
     title: 'Weekly Sales Meeting Audit',
@@ -18,7 +18,7 @@ const latestProjects = [
     tech: ['Gemini (Vertex AI)', 'Flask', 'pandas', 'Docker'],
     icon: ClipboardCheck,
     color: 'from-yellow-500 to-orange-500',
-    image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop'
+    image: `${import.meta.env.BASE_URL}projects/weekly-sales-meeting-audit.jpg`
   },
   {
     title: 'Sales Workforce Assessment',
@@ -27,7 +27,7 @@ const latestProjects = [
     tech: ['Gemini (Vertex AI)', 'GCS', 'Google Drive API', 'Flask'],
     icon: Users,
     color: 'from-teal-500 to-cyan-500',
-    image: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&h=400&fit=crop'
+    image: `${import.meta.env.BASE_URL}projects/sales-workforce-assessment.jpg`
   },
   {
     title: 'Multilingual TV News Transcription',
@@ -36,16 +36,16 @@ const latestProjects = [
     tech: ['NVIDIA NeMo', 'PyTorch', 'FAISS', 'PostgreSQL'],
     icon: Radio,
     color: 'from-purple-500 to-pink-500',
-    image: 'https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=600&h=400&fit=crop'
+    image: `${import.meta.env.BASE_URL}projects/multilingual-tv-news.jpg`
   },
   {
     title: '"Shazam for TV Ads"',
     category: 'Audio Fingerprinting',
-    description: 'Finds every airing of a commercial across recorded TV channels with sub-second timing, labelling each airing full or partial with a confidence score.',
+    description: 'Finds every airing of a commercial across recorded TV channels with its start and end time, labelling each airing full or partial with a confidence score.',
     tech: ['librosa', 'SciPy', 'FFmpeg', 'React'],
     icon: Video,
     color: 'from-green-500 to-emerald-500',
-    image: 'https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=600&h=400&fit=crop'
+    image: `${import.meta.env.BASE_URL}projects/tv-commercial-detection.jpg`
   },
   {
     title: 'Multi-Agent Department Routing',
