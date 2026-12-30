@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, Terminal, ShieldCheck, ClipboardCheck, Users, Radio, Video, Network } from 'lucide-react';
+import { ArrowRight, Terminal, ShieldCheck, ClipboardCheck, Users, Radio, Video, ScanSearch } from 'lucide-react';
 
 const stats = [
   { value: '6', suffix: '+', label: 'Years in Data & AI' },
@@ -15,7 +15,7 @@ const featured = [
   { name: 'Sales Workforce Assessment', icon: Users },
   { name: 'TV News Transcription', icon: Radio },
   { name: 'TV Ad Detection', icon: Video },
-  { name: 'Multi-Agent Routing', icon: Network },
+  { name: 'Valecta AI Auditor', icon: ScanSearch },
 ];
 
 const HeroSection = () => {

@@ -1,4 +1,4 @@
-import { ArrowRight, ShieldCheck, Radio, Video, Network, ClipboardCheck, Users } from 'lucide-react';
+import { ArrowRight, ShieldCheck, Radio, Video, ScanSearch, ClipboardCheck, Users } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const latestProjects = [
@@ -48,13 +48,13 @@ const latestProjects = [
     image: `${import.meta.env.BASE_URL}projects/tv-commercial-detection.jpg`
   },
   {
-    title: 'Multi-Agent Department Routing',
+    title: 'Valecta AI Compliance Auditor',
     category: 'Agentic AI',
-    description: 'CrewAI multi-agent system that routes each query to the right department\'s agent, alongside RAG chatbots for enterprise clients.',
-    tech: ['CrewAI', 'GPT-4', 'LangChain', 'RAG'],
-    icon: Network,
-    color: 'from-orange-500 to-red-500',
-    image: 'https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&h=400&fit=crop'
+    description: 'Seven AI agents check company policies and evidence against 9 standards, including ISO 27001, ISO 9001 and GDPR, then report every gap and how to fix it.',
+    tech: ['LangChain', 'OpenAI', 'FastAPI', 'React'],
+    icon: ScanSearch,
+    color: 'from-violet-500 to-purple-500',
+    image: `${import.meta.env.BASE_URL}projects/valecta-ai-dashboard.jpg`
   }
 ];
 

@@ -293,6 +293,20 @@ const projects: Project[] = [
     tags: ['Gemini', 'GCP', 'Flask', 'React Native', 'Kotlin', 'Docker'],
   },
   {
+    title: 'Valecta AI: Multi-Agent Compliance Auditor',
+    image: 'valecta-ai',
+    category: 'Agentic AI',
+    icon: ScanSearch,
+    description: 'Checks company policies and evidence against 9 standards and shows every gap and how to fix it. Built for Valecta, Netherlands.',
+    details: [
+      'Covers ISO 27001, 9001, 14001, 45001, 22301, 42001 and 20000-1, NIST CSF 2.0 and GDPR: 610 requirements',
+      'Seven AI agents plan, examine, challenge each other\'s findings and write the report',
+      'Code checks every AI quote against the documents and flags any it cannot find',
+      'React and FastAPI web app with user accounts, private audits, and PDF and Excel reports',
+    ],
+    tags: ['LangChain', 'OpenAI', 'FastAPI', 'React', 'SQLite', 'Tesseract OCR'],
+  },
+  {
     title: 'Multilingual TV News Transcription & Media Intelligence',
     image: 'multilingual-tv-news',
     category: 'Speech & Audio',
